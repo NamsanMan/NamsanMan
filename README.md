@@ -86,7 +86,6 @@ I deploy them and measure them on a Jetson Orin Nano, an Android phone and a Ras
 
 ## Papers
 
-- EVWF-KD. Expert Systems with Applications, first author, under review.
 - A Review on Semantic Segmentation of Degraded Low-resolution Images from Vehicle-mounted Front-facing Cameras.
   IEIE Fall Conference 2026.
 

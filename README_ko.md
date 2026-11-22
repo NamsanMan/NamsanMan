@@ -83,7 +83,6 @@ Computer vision · 경량 모델 · 엣지 배포
 
 ## 논문
 
-- EVWF-KD. Expert Systems with Applications, 제1저자, 심사 중.
 - 차량 전방 카메라의 열화 저해상도 영상 시맨틱 분할을 위한 기존 연구 분석. 2026 대한전자공학회 추계학술대회.
 
 ## 활동
