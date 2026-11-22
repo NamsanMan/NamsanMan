@@ -17,25 +17,6 @@ Computer vision · 경량 모델 · 엣지 배포
 해상도가 낮거나 화질이 나쁜 영상에서도 잘 동작하는 경량 vision 모델(segmentation, detection, tracking)을 연구한다.
 만든 모델은 Jetson Orin Nano, Android 폰, Raspberry Pi 5에 올려서 직접 측정한다.
 
-## 연구
-
-### EVWF-KD
-
-저해상도에 노이즈까지 섞인 도로 영상의 semantic segmentation. 고해상도 영상과 pseudo-depth를 보는 teacher의 지식을,
-저해상도 영상만 보는 3.7M 파라미터 student에 증류했다.
-
-| 논문 | 속도 | 데이터셋 |
-| :--- | :--- | :--- |
-| Expert Systems with Applications, 제1저자 (심사 중) | Jetson Orin Nano 125 FPS, 스마트폰 59.4 FPS | CamVid, KITTI, MiniCity |
-
-<p>
-  <img src="https://img.shields.io/badge/Knowledge_Distillation-30363D?style=flat-square" />
-  <img src="https://img.shields.io/badge/Semantic_Segmentation-30363D?style=flat-square" />
-  <img src="https://img.shields.io/badge/Edge_AI-30363D?style=flat-square" />
-</p>
-
-[코드](https://github.com/NamsanMan/EVWF-KD)
-
 ## 프로젝트
 
 <table>

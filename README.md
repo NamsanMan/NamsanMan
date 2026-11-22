@@ -17,25 +17,6 @@ English · [한국어](README_ko.md)
 I work on lightweight vision models (segmentation, detection, tracking) for low-resolution and low-quality images.
 I deploy them and measure them on a Jetson Orin Nano, an Android phone and a Raspberry Pi 5.
 
-## Research
-
-### EVWF-KD
-
-Semantic segmentation of noisy, low-resolution road images. A teacher that sees the high-resolution image and a
-pseudo-depth map is distilled into a 3.7M-parameter student that sees only the low-resolution image.
-
-| Paper | Speed | Datasets |
-| :--- | :--- | :--- |
-| Expert Systems with Applications, first author (under review) | 125 FPS on Jetson Orin Nano, 59.4 FPS on a phone | CamVid, KITTI, MiniCity |
-
-<p>
-  <img src="https://img.shields.io/badge/Knowledge_Distillation-30363D?style=flat-square" />
-  <img src="https://img.shields.io/badge/Semantic_Segmentation-30363D?style=flat-square" />
-  <img src="https://img.shields.io/badge/Edge_AI-30363D?style=flat-square" />
-</p>
-
-[Code](https://github.com/NamsanMan/EVWF-KD)
-
 ## Projects
 
 <table>
