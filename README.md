@@ -56,7 +56,7 @@ I deploy them and measure them on a Jetson Orin Nano, an Android phone and a Ras
         <img src="https://raw.githubusercontent.com/NamsanMan/floor-vision-robot/main/media/git_02_goal_lidar_vs_camera.gif" width="100%" alt="Driving to a goal with LiDAR only vs camera with obstacle memory" />
       </a>
       <h3>floor-vision-robot</h3>
-      <p>A Raspberry Pi 5 robot that stops before low obstacles (books, cups, cables) its 2D LiDAR cannot see. My
+      <p>A Raspberry Pi 5 robot that avoids low obstacles (books, cups, cables) its 2D LiDAR cannot see. My
       segmentation model, fine-tuned to segment the floor, runs in INT8 on the Pi CPU (84 ms per frame) and feeds the
       obstacles to Nav2.</p>
       <p>
