@@ -107,10 +107,11 @@ I deploy them and measure them on a Jetson Orin Nano, an Android phone and a Ras
       <h3>Awesome Physical AI</h3>
       <p>An index of open-source Physical AI models, datasets and simulators run by PyTorch KR. I wrote the first
       version of the discovery script and the weekly GitHub Actions workflow that collects new candidates and opens them
-      as issues. I also gave a seminar talk, On-board inference for Physical AI (Oct 2026).</p>
+      as issues. I was also a seminar speaker (Oct 2026). My talk, "On-board inference for Physical AI", covered why
+      and how to run vision models inside the robot instead of on a server.</p>
       <p>
         <img src="https://img.shields.io/badge/GitHub_Actions-30363D?style=flat-square" />
-        <img src="https://img.shields.io/badge/Seminar_Talk-30363D?style=flat-square" />
+        <img src="https://img.shields.io/badge/Seminar_Speaker-30363D?style=flat-square" />
         <a href="https://github.com/PyTorchKR/Awesome-Physical-AI/pulls?q=is%3Apr+author%3ANamsanMan"><img src="https://img.shields.io/github/issues-search?query=repo%3APyTorchKR%2FAwesome-Physical-AI%20is%3Apr%20is%3Amerged%20author%3ANamsanMan&label=merged%20PRs&style=flat-square&labelColor=30363D&color=4C5866" alt="Merged PRs" /></a>
       </p>
       <p><a href="https://github.com/PyTorchKR/Awesome-Physical-AI">Code</a> · <a href="https://pytorchkr.github.io/Awesome-Physical-AI">Dashboard</a></p>
