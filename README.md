@@ -55,7 +55,7 @@ I deploy them and measure them on a Jetson Orin Nano, an Android phone and a Ras
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/NamsanMan/floor-vision-robot">
-        <img src="https://raw.githubusercontent.com/NamsanMan/floor-vision-robot/main/media/git_01_lidar_vs_camera_stop.gif" width="100%" alt="LiDAR only vs camera floor segmentation" />
+        <img src="https://raw.githubusercontent.com/NamsanMan/floor-vision-robot/main/media/git_02_goal_lidar_vs_camera.gif" width="100%" alt="Driving to a goal with LiDAR only vs camera with obstacle memory" />
       </a>
       <h3>floor-vision-robot</h3>
       <p>A Raspberry Pi 5 robot that stops before low obstacles (books, cups, cables) its 2D LiDAR cannot see. My
@@ -84,16 +84,46 @@ I deploy them and measure them on a Jetson Orin Nano, an Android phone and a Ras
   </tr>
 </table>
 
+## Open source contributions
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PyTorchKR/tutorials-kr">
+        <img src="assets/oss_pytorch_tutorials_kr.png" width="100%" alt="PyTorch Korean tutorials site" />
+      </a>
+      <h3>PyTorch Korean tutorials</h3>
+      <p>Contributor through OSSCA 2026. I translated the Per-sample gradients tutorial into Korean, added knowledge
+      distillation to the translation glossary and fixed typos in the torch.nn tutorial.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PyTorch_KR-30363D?style=flat-square" />
+        <img src="https://img.shields.io/badge/Translation-30363D?style=flat-square" />
+        <a href="https://github.com/PyTorchKR/tutorials-kr/pulls?q=is%3Apr+author%3ANamsanMan"><img src="https://img.shields.io/github/issues-search?query=repo%3APyTorchKR%2Ftutorials-kr%20is%3Apr%20is%3Amerged%20author%3ANamsanMan&label=merged%20PRs&style=flat-square&labelColor=30363D&color=4C5866" alt="Merged PRs" /></a>
+      </p>
+      <p><a href="https://github.com/PyTorchKR/tutorials-kr/blob/master/intermediate_source/per_sample_grads.py">Translated tutorial</a> · <a href="https://github.com/PyTorchKR/tutorials-kr/pulls?q=is%3Apr+author%3ANamsanMan">Pull requests</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pytorchkr.github.io/Awesome-Physical-AI">
+        <img src="assets/oss_awesome_physical_ai.png" width="100%" alt="Awesome Physical AI dashboard" />
+      </a>
+      <h3>Awesome Physical AI</h3>
+      <p>An index of open-source Physical AI models, datasets and simulators run by PyTorch KR. I wrote the first
+      version of the discovery script and the weekly GitHub Actions workflow that collects new candidates and opens them
+      as issues. I also gave a seminar talk, On-board inference for Physical AI (Oct 2026).</p>
+      <p>
+        <img src="https://img.shields.io/badge/GitHub_Actions-30363D?style=flat-square" />
+        <img src="https://img.shields.io/badge/Seminar_Talk-30363D?style=flat-square" />
+        <a href="https://github.com/PyTorchKR/Awesome-Physical-AI/pulls?q=is%3Apr+author%3ANamsanMan"><img src="https://img.shields.io/github/issues-search?query=repo%3APyTorchKR%2FAwesome-Physical-AI%20is%3Apr%20is%3Amerged%20author%3ANamsanMan&label=merged%20PRs&style=flat-square&labelColor=30363D&color=4C5866" alt="Merged PRs" /></a>
+      </p>
+      <p><a href="https://github.com/PyTorchKR/Awesome-Physical-AI">Code</a> · <a href="https://pytorchkr.github.io/Awesome-Physical-AI">Dashboard</a></p>
+    </td>
+  </tr>
+</table>
+
 ## Papers
 
 - A Review on Semantic Segmentation of Degraded Low-resolution Images from Vehicle-mounted Front-facing Cameras.
   IEIE Fall Conference 2026.
-
-## Activities
-
-- AI Hack Camp 2026, Encouragement Award
-- OSSCA, contributor to the [PyTorch Korean tutorials](https://github.com/PyTorchKR/tutorials-kr)
-- [Awesome-Physical-AI](https://github.com/PyTorchKR/Awesome-Physical-AI) (PyTorch KR), contributor and seminar speaker
 
 ## Tools
 

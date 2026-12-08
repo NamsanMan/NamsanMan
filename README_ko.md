@@ -54,7 +54,7 @@ Computer vision · 경량 모델 · 엣지 배포
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/NamsanMan/floor-vision-robot">
-        <img src="https://raw.githubusercontent.com/NamsanMan/floor-vision-robot/main/media/git_01_lidar_vs_camera_stop.gif" width="100%" alt="LiDAR만 쓸 때와 카메라 바닥 분할을 쓸 때 비교" />
+        <img src="https://raw.githubusercontent.com/NamsanMan/floor-vision-robot/main/media/git_02_goal_lidar_vs_camera.gif" width="100%" alt="목표까지 갈 때 LiDAR만 쓴 경우와 카메라와 장애물 기억을 쓴 경우 비교" />
       </a>
       <h3>floor-vision-robot</h3>
       <p>2D LiDAR가 못 보는 낮은 장애물(책, 컵, 케이블)을 카메라 floor segmentation으로 찾아 Nav2에 넣었다. 연구에서
@@ -81,15 +81,45 @@ Computer vision · 경량 모델 · 엣지 배포
   </tr>
 </table>
 
+## 오픈소스 기여
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PyTorchKR/tutorials-kr">
+        <img src="assets/oss_pytorch_tutorials_kr.png" width="100%" alt="파이토치 한국어 튜토리얼 사이트" />
+      </a>
+      <h3>파이토치 한국어 튜토리얼</h3>
+      <p>OSSCA 2026에 참여해 기여했다. 표본별 변화도(Per-sample gradients) 튜토리얼을 한국어로 번역했고, 번역 용어집에
+      knowledge distillation을 추가했으며, torch.nn 튜토리얼의 오탈자를 고쳤다.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PyTorch_KR-30363D?style=flat-square" />
+        <img src="https://img.shields.io/badge/Translation-30363D?style=flat-square" />
+        <a href="https://github.com/PyTorchKR/tutorials-kr/pulls?q=is%3Apr+author%3ANamsanMan"><img src="https://img.shields.io/github/issues-search?query=repo%3APyTorchKR%2Ftutorials-kr%20is%3Apr%20is%3Amerged%20author%3ANamsanMan&label=merged%20PRs&style=flat-square&labelColor=30363D&color=4C5866" alt="병합된 PR" /></a>
+      </p>
+      <p><a href="https://github.com/PyTorchKR/tutorials-kr/blob/master/intermediate_source/per_sample_grads.py">번역한 튜토리얼</a> · <a href="https://github.com/PyTorchKR/tutorials-kr/pulls?q=is%3Apr+author%3ANamsanMan">PR 목록</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pytorchkr.github.io/Awesome-Physical-AI">
+        <img src="assets/oss_awesome_physical_ai.png" width="100%" alt="Awesome Physical AI 대시보드" />
+      </a>
+      <h3>Awesome Physical AI</h3>
+      <p>PyTorch KR이 운영하는 Physical AI 오픈소스(모델, 데이터셋, 시뮬레이터) 인덱스다. 새 후보를 찾는 discovery
+      스크립트의 첫 버전과, 이를 매주 GitHub Actions로 돌려 후보를 issue로 올리는 workflow를 만들었다. 2026년 10월
+      세미나에서 "Physical AI를 위한 온보드 추론"을 발표했다.</p>
+      <p>
+        <img src="https://img.shields.io/badge/GitHub_Actions-30363D?style=flat-square" />
+        <img src="https://img.shields.io/badge/Seminar_Talk-30363D?style=flat-square" />
+        <a href="https://github.com/PyTorchKR/Awesome-Physical-AI/pulls?q=is%3Apr+author%3ANamsanMan"><img src="https://img.shields.io/github/issues-search?query=repo%3APyTorchKR%2FAwesome-Physical-AI%20is%3Apr%20is%3Amerged%20author%3ANamsanMan&label=merged%20PRs&style=flat-square&labelColor=30363D&color=4C5866" alt="병합된 PR" /></a>
+      </p>
+      <p><a href="https://github.com/PyTorchKR/Awesome-Physical-AI">코드</a> · <a href="https://pytorchkr.github.io/Awesome-Physical-AI">대시보드</a></p>
+    </td>
+  </tr>
+</table>
+
 ## 논문
 
 - 차량 전방 카메라의 열화 저해상도 영상 시맨틱 분할을 위한 기존 연구 분석. 2026 대한전자공학회 추계학술대회.
-
-## 활동
-
-- AI Hack Camp 2026 장려상
-- OSSCA, [파이토치 한국어 튜토리얼](https://github.com/PyTorchKR/tutorials-kr) 기여
-- [Awesome-Physical-AI](https://github.com/PyTorchKR/Awesome-Physical-AI)(PyTorch KR) 기여, 세미나 발표
 
 ## 도구
 
