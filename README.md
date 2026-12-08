@@ -8,8 +8,6 @@ M.S. student, Dongguk University · graduating Aug 2027
 
 <a href="mailto:inislike@naver.com"><img src="https://img.shields.io/badge/inislike%40naver.com-30363D?style=flat-square&logo=naver&logoColor=white" alt="Email" /></a>
 
-English · [한국어](README_ko.md)
-
 </div>
 
 ---
